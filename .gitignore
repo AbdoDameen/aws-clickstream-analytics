@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AWS
+.aws/
+credentials
+*.pem
+*.key
+
+# Generated data
+*.json
+!src/glue/schema.sql
+!sql/analytical-queries.sql
+clickstream_events*.json
+
+# Logs
+*.log
